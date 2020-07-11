@@ -10,3 +10,8 @@
 ![](https://taki-lab.site/bocci/wp-content/uploads/2020/05/4e6a3ee49d2e75c647f7d3cc601009e2.jpg)
 
 マスクされていない空きマスが数字と一致する場合は、そのマスを塗る
+
+## 解析パターン3
+![](https://taki-lab.site/bocci/wp-content/uploads/2020/05/cad6868ee63a7c6549e8d03d7c7afcae.jpg)
+
+塗られているマスが数字と一致する場合は、それ以外のマスをマスクする
